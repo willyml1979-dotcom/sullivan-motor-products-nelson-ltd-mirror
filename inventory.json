@@ -1,7 +1,7 @@
 {
   "dealership": "Sullivan Motor Products Nelson Ltd",
-  "generated_at": "2026-11-18T21:53:28",
-  "vehicle_count": 79,
+  "generated_at": "2026-12-10T16:27:42",
+  "vehicle_count": 81,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -156,7 +156,7 @@
       "make": "FORD",
       "model": "F-150",
       "condition": "new",
-      "price": 33980.0,
+      "price": 24980.0,
       "price_currency": "CAD"
     },
     {
@@ -402,83 +402,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 JEEP CHEROKEELaredo 4x4",
-      "vin": "3C4PJMB21TT275997",
-      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/e2c34cb7af52.html",
-      "year": 2026,
-      "make": "JEEP",
-      "model": "Cherokee",
-      "condition": "new",
-      "price": 47390.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 JEEP CHEROKEELaredo 4x4",
-      "vin": "3C4PJMB22TT268816",
-      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/3dfc4ba70525.html",
-      "year": 2026,
-      "make": "JEEP",
-      "model": "Cherokee",
-      "condition": "new",
-      "price": 47885.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 JEEP CHEROKEELaredo 4x4",
-      "vin": "3C4PJMB23TT275998",
-      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/c7a9b2ed0d1e.html",
-      "year": 2026,
-      "make": "JEEP",
-      "model": "Cherokee",
-      "condition": "new",
-      "price": 47885.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 JEEP CHEROKEELaredo 4x4",
-      "vin": "3C4PJMB26TT276515",
-      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/ba59ae077d91.html",
-      "year": 2026,
-      "make": "JEEP",
-      "model": "Cherokee",
-      "condition": "new",
-      "price": 48180.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 JEEP CHEROKEELaredo 4x4",
-      "vin": "3C4PJMB28TT275995",
-      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/e3b710e0b9ed.html",
-      "year": 2026,
-      "make": "JEEP",
-      "model": "Cherokee",
-      "condition": "new",
-      "price": 47885.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 JEEP CHEROKEELaredo 4x4",
-      "vin": "3C4PJMB2XTT290031",
-      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/254d2cab6fd7.html",
-      "year": 2026,
-      "make": "JEEP",
-      "model": "Cherokee",
-      "condition": "new",
-      "price": 48775.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 JEEP CHEROKEELimited 4x4",
-      "vin": "3C4PJMB23TT150712",
-      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/2604b5f2a3c3.html",
-      "year": 2026,
-      "make": "JEEP",
-      "model": "Cherokee",
-      "condition": "new",
-      "price": 56775.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 JEEP CHEROKEEOverland 4x4",
       "vin": "3C4PJMC20TT261426",
       "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/2a0c688a867a.html",
@@ -535,17 +458,6 @@
     },
     {
       "name": "2026 JEEP COMPASSSport 4x4",
-      "vin": "3C4NJDAN9TT153844",
-      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/92780db5d818.html",
-      "year": 2026,
-      "make": "JEEP",
-      "model": "Compass",
-      "condition": "new",
-      "price": 37490.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 JEEP COMPASSSport 4x4",
       "vin": "3C4NJDANXTT156204",
       "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/893b70b93cb3.html",
       "year": 2026,
@@ -567,6 +479,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 JEEP GRAND CHEROKEELimited 4x4",
+      "vin": "1C4RJHAR1TC250060",
+      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/b611e3cf6e0f.html",
+      "year": 2026,
+      "make": "JEEP",
+      "model": "Grand Cherokee",
+      "condition": "new",
+      "price": 76675.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 JEEP WRANGLERSahara 4 Door 4x4",
       "vin": "1C4PJXEN4TW215813",
       "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/b812aca22663.html",
@@ -574,7 +497,7 @@
       "make": "JEEP",
       "model": "Wrangler",
       "condition": "new",
-      "price": 66470.0,
+      "price": 64470.0,
       "price_currency": "CAD"
     },
     {
@@ -589,17 +512,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 RAM 1500Express 4x4 Quad Cab 6'4 Box",
-      "vin": "1C6RRFCG1TN388976",
-      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/d1257e11494d.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "new",
-      "price": 56995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 RAM 1500Express 4x4 Crew Cab 5'7 Box",
       "vin": "1C6SRFGP2TN377948",
       "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/94ad8cd3cab3.html",
@@ -607,7 +519,7 @@
       "make": "RAM",
       "model": "1500",
       "condition": "new",
-      "price": 66685.0,
+      "price": 64685.0,
       "price_currency": "CAD"
     },
     {
@@ -618,7 +530,7 @@
       "make": "RAM",
       "model": "1500",
       "condition": "new",
-      "price": 67975.0,
+      "price": 65975.0,
       "price_currency": "CAD"
     },
     {
@@ -629,7 +541,7 @@
       "make": "RAM",
       "model": "1500",
       "condition": "new",
-      "price": 67975.0,
+      "price": 65975.0,
       "price_currency": "CAD"
     },
     {
@@ -640,46 +552,24 @@
       "make": "RAM",
       "model": "1500",
       "condition": "new",
-      "price": 62840.0,
+      "price": 60840.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 RAM 1500Express 4x4 Crew Cab 5'7 Box",
-      "vin": "1C6SRFGP4TN375960",
-      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/d6641334ec43.html",
+      "name": "2026 RAM 1500Express 4x4 Quad Cab 6'4 Box",
+      "vin": "1C6RRFCG1TN388976",
+      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/89ce639777b0.html",
       "year": 2026,
       "make": "RAM",
       "model": "1500",
       "condition": "new",
-      "price": 73275.0,
+      "price": 65640.0,
       "price_currency": "CAD"
     },
     {
       "name": "2026 RAM 1500Rebel 4x4 Crew Cab 5'7 Box",
       "vin": "1C6SRFLP8TN335869",
       "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/60fb550c63a2.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "new",
-      "price": 87810.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 RAM 1500Rebel 4x4 Crew Cab 5'7 Box",
-      "vin": "1C6SRFLT2TN391254",
-      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/b05696fc3116.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "new",
-      "price": 91915.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 RAM 1500Rebel 4x4 Crew Cab 5'7 Box",
-      "vin": "3C6SRFLP4T4207462",
-      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/edc283a712b5.html",
       "year": 2026,
       "make": "RAM",
       "model": "1500",
@@ -750,29 +640,18 @@
       "make": "RAM",
       "model": "3500",
       "condition": "new",
-      "price": 109305.0,
+      "price": 107305.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 RAM 3500Tradesman 4x4 Crew Cab 6'4 Box",
-      "vin": "3C63R3CL3TG170466",
-      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/9b87c5596eab.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "3500",
-      "condition": "new",
-      "price": 93760.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 CHRYSLER GRAND CARAVANSXT 2WD",
-      "vin": "2C4RC1ZG2VR618258",
-      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/ca0c2bb07d7d.html",
+      "name": "2027 CHRYSLER PACIFICASelect",
+      "vin": "2C4RC1BG8VR644194",
+      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/3b97ec2f3e16.html",
       "year": 2027,
       "make": "CHRYSLER",
-      "model": "Grand Caravan",
+      "model": "Pacifica",
       "condition": "new",
-      "price": 50195.0,
+      "price": 57030.0,
       "price_currency": "CAD"
     },
     {
@@ -787,14 +666,80 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 JEEP GRAND WAGONEERLimited Reserve",
+      "name": "2027 CHRYSLER PACIFICASelect AWD",
+      "vin": "2C4RC3BG3VR645913",
+      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/b0199eb8c2ac.html",
+      "year": 2027,
+      "make": "CHRYSLER",
+      "model": "Pacifica",
+      "condition": "new",
+      "price": 63380.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 JEEP CHEROKEEOverland 4x4",
+      "vin": "3C4PJMH21VT559236",
+      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/f000d292ff80.html",
+      "year": 2027,
+      "make": "JEEP",
+      "model": "Cherokee",
+      "condition": "new",
+      "price": 61820.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 JEEP GRAND CHEROKEELaredo X",
+      "vin": "1C4RJHAG8VC610426",
+      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/9ea73a41d621.html",
+      "year": 2027,
+      "make": "JEEP",
+      "model": "Grand Cherokee",
+      "condition": "new",
+      "price": 72030.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 JEEP GRAND CHEROKEELaredo X",
+      "vin": "1C4RJHAGXVC610427",
+      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/859812cc5770.html",
+      "year": 2027,
+      "make": "JEEP",
+      "model": "Grand Cherokee",
+      "condition": "new",
+      "price": 72130.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 JEEP GRAND WAGONEERLimited Reserve 4x4",
       "vin": "1C4SJVBP5VS557317",
       "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/4b33cc611230.html",
       "year": 2027,
       "make": "JEEP",
       "model": "Grand Wagoneer",
       "condition": "new",
-      "price": 110596.0,
+      "price": 108830.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 JEEP GRAND WAGONEEROverland",
+      "vin": "1C4SJVDPXVS571629",
+      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/d133692ab259.html",
+      "year": 2027,
+      "make": "JEEP",
+      "model": "Grand Wagoneer",
+      "condition": "new",
+      "price": 111550.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 JEEP WRANGLER4-Door Sahara",
+      "vin": "1C4PJXEN9VW616860",
+      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/3fd93ac21244.html",
+      "year": 2027,
+      "make": "JEEP",
+      "model": "WRANGLER4-Door Sahara",
+      "condition": "new",
+      "price": 72715.0,
       "price_currency": "CAD"
     },
     {
@@ -809,14 +754,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 RAM 1500Big Horn 4x4 Crew Cab 6'4 Box",
-      "vin": "1C6SRFMP8VN598137",
-      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/44c767a2f703.html",
+      "name": "2027 JEEP WRANGLERSmoky Mountain",
+      "vin": "1C4PJXDG9VW616859",
+      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/d94e1abad16b.html",
       "year": 2027,
-      "make": "RAM",
-      "model": "1500",
+      "make": "JEEP",
+      "model": "Wrangler",
       "condition": "new",
-      "price": 81660.0,
+      "price": 73980.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 JEEP WRANGLERSmoky Mountain 4 Door 4x4 *Ltd Avail*",
+      "vin": "1C4PJXDN0VW601987",
+      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/98d66afc291c.html",
+      "year": 2027,
+      "make": "JEEP",
+      "model": "Wrangler",
+      "condition": "new",
+      "price": 72525.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 JEEP WRANGLERSmoky Mountain 4 Door 4x4 *Ltd Avail*",
+      "vin": "1C4PJXDN9VW601986",
+      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/c375d5d97f1e.html",
+      "year": 2027,
+      "make": "JEEP",
+      "model": "Wrangler",
+      "condition": "new",
+      "price": 72625.0,
       "price_currency": "CAD"
     },
     {
@@ -831,14 +798,69 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 RAM 2500Big Horn 4x4 Crew Cab 8' Box",
-      "vin": "3C63R5JL7VG369201",
-      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/1ab1cba9d833.html",
+      "name": "2027 RAM 1500Big Horn 4x4 Crew Cab 5'7 Box",
+      "vin": "1C6SRFFT4VN604347",
+      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/44a99362e817.html",
       "year": 2027,
       "make": "RAM",
-      "model": "2500",
+      "model": "1500",
       "condition": "new",
-      "price": 103365.0,
+      "price": 77525.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 RAM 1500Big Horn Fleet/Commercial",
+      "vin": "1C6SRFMP5VN655183",
+      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/e7d63817166c.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "new",
+      "price": 82505.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 RAM 1500Big Horn Fleet/Commercial",
+      "vin": "1C6SRFMP7VN655184",
+      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/8e65e001258e.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "new",
+      "price": 82405.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 RAM 1500Big Horn 4x4 Crew Cab 6'4 Box",
+      "vin": "1C6SRFMP8VN598137",
+      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/2f43b44296a2.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "new",
+      "price": 81660.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 RAM 1500Black Express",
+      "vin": "1C6RRFCG5VN651960",
+      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/4370a275d3a6.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "new",
+      "price": 65540.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 RAM 1500Rebel",
+      "vin": "3C6SRFLP4V4532650",
+      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/new/f01c48c09671.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "new",
+      "price": 92710.0,
       "price_currency": "CAD"
     },
     {
