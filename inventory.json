@@ -1,7 +1,7 @@
 {
   "dealership": "Sullivan Motor Products Nelson Ltd",
-  "generated_at": "2026-12-10T16:27:42",
-  "vehicle_count": 81,
+  "generated_at": "2026-12-10T19:00:35",
+  "vehicle_count": 82,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -72,17 +72,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 JEEP GLADIATOROverland 4x4",
-      "vin": "1C6HJTFGXLL145773",
-      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/used/6cadc28c3eda.html",
-      "year": 2020,
-      "make": "JEEP",
-      "model": "Gladiator",
-      "condition": "used",
-      "price": 33980.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2020 JEEP WRANGLERRubicon 4x4",
       "vin": "1C4HJXCG3LW304958",
       "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/used/48053937a591.html",
@@ -102,6 +91,28 @@
       "model": "3500",
       "condition": "used",
       "price": 49995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 HYUNDAI ELANTRAPreferred IVT w/Sun & Tech Package",
+      "vin": "KMHLM4AG3MU070378",
+      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/used/e6f939473279.html",
+      "year": 2021,
+      "make": "HYUNDAI",
+      "model": "Elantra",
+      "condition": "used",
+      "price": 24980.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 JEEP CHEROKEETrailhawk Elite 4x4",
+      "vin": "1C4PJMBX7MD227844",
+      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/used/96ff22dac079.html",
+      "year": 2021,
+      "make": "JEEP",
+      "model": "Cherokee",
+      "condition": "used",
+      "price": 33980.0,
       "price_currency": "CAD"
     },
     {
@@ -127,6 +138,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2022 JEEP COMPASSNorth 4x4",
+      "vin": "3C4NJDBB1NT142649",
+      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/used/53c789d23ff0.html",
+      "year": 2022,
+      "make": "JEEP",
+      "model": "Compass",
+      "condition": "used",
+      "price": 42585.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2022 JEEP GLADIATORWillys 4x4",
       "vin": "1C6HJTAG5NL155685",
       "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/used/5b62a5ef97a6.html",
@@ -138,14 +160,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 RAM 3500Limited Longhorn 4x4 Crew Cab 8' Box",
-      "vin": "3C63R3KLXNG260508",
-      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/used/9f31eb2fa85f.html",
+      "name": "2022 RAM 3500Laramie 4x4 Crew Cab 6'4 Box",
+      "vin": "3C63R3EL0NG288264",
+      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/used/790f57c1ef30.html",
       "year": 2022,
       "make": "RAM",
       "model": "3500",
       "condition": "used",
-      "price": 69995.0,
+      "price": 107305.0,
       "price_currency": "CAD"
     },
     {
@@ -171,17 +193,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 JEEP CHEROKEEAltitude 4x4",
-      "vin": "1C4PJMMBXPD103220",
-      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/used/d2c082911534.html",
-      "year": 2023,
-      "make": "JEEP",
-      "model": "Cherokee",
-      "condition": "used",
-      "price": 44071.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 JEEP GRAND CHEROKEE 4XE4x4",
       "vin": "1C4RJYB66PC615861",
       "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/used/b2cf09d83712.html",
@@ -190,17 +201,6 @@
       "model": "Grand Cherokee",
       "condition": "used",
       "price": 45995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 JEEP WRANGLERSahara 4 Door 4x4",
-      "vin": "1C4HJXEN7PW586586",
-      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/used/1ce95d428d2c.html",
-      "year": 2023,
-      "make": "JEEP",
-      "model": "Wrangler",
-      "condition": "used",
-      "price": 36876.0,
       "price_currency": "CAD"
     },
     {
@@ -278,6 +278,17 @@
       "model": "Grand Cherokee",
       "condition": "new",
       "price": 77335.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 RAM 1500Big Horn 4x4 Crew Cab 5'7 Box",
+      "vin": "1C6SRFFT7RN152464",
+      "url": "https://willyml1979-dotcom.github.io/sullivan-motor-products-nelson-ltd-mirror/used/b7c4def68e17.html",
+      "year": 2024,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "used",
+      "price": 46800.0,
       "price_currency": "CAD"
     },
     {
@@ -387,7 +398,7 @@
       "make": "JEEP",
       "model": "Wrangler",
       "condition": "used",
-      "price": 54900.0,
+      "price": 52900.0,
       "price_currency": "CAD"
     },
     {
@@ -398,7 +409,7 @@
       "make": "JEEP",
       "model": "Wrangler",
       "condition": "used",
-      "price": 70690.0,
+      "price": 52900.0,
       "price_currency": "CAD"
     },
     {
